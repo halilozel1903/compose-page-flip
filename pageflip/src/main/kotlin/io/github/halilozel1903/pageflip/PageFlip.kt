@@ -194,7 +194,9 @@ public fun PageFlip(
                         val gap = (spine.last - spine.first) / 2f / size.width.coerceAtLeast(1f)
                         val overhang = if (twoPages) gap else 0f
                         transformOrigin = TransformOrigin(if (onRight) -overhang else 1f + overhang, 0.5f)
-                        cameraDistance = 20f
+                        // One unit is 72 pixels. A fixed distance would blow up the leaf on large or dense screens,
+                        // so the camera stays a fixed number of page widths away.
+                        cameraDistance = CameraPageWidths * size.width / 72f
                         clip = true
                     }
                 }
@@ -243,3 +245,6 @@ private class FlipDragState(private val state: PageFlipState) : DraggableState {
 
     override fun dispatchRawDelta(delta: Float) = Unit
 }
+
+/** How far the camera is from the book, in page widths: about how far a reader holds one. */
+private const val CameraPageWidths = 6f
