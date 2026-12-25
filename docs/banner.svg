@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-label="compose-page-flip: an open book with a page turning over the fold in the middle">
+  <rect width="1280" height="480" fill="#F3EBDD"/>
+  <text x="72" y="236" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="50" font-weight="700" fill="#2F2A26">compose-page-flip</text>
+  <text x="72" y="300" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="25" fill="#6E6256">Pages that turn over the fold,</text>
+  <text x="72" y="336" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="25" fill="#6E6256">two at a time when there is room</text>
+  <path d="M640 106h286v300H640z" fill="#C98B5E"/><path d="M926 106h286v300H926z" fill="#C98B5E"/>
+  <path d="M656 92c90-14 190-8 270 16v286c-80-24-180-30-270-16z" fill="#FFFDF8"/>
+  <path d="M1196 92c-90-14-190-8-270 16v286c80-24 180-30 270-16z" fill="#FFFDF8"/>
+  <path d="M690 124c70-8 140-5 204 10v110c-64-15-134-18-204-10z" fill="#7FA8C9"/>
+  <path d="M690 206c40-34 76-30 110-6 30-22 62-18 94 16v28c-64-15-134-18-204-10z" fill="#3F6C8F"/>
+  <circle cx="850" cy="158" r="17" fill="#FFE3A3"/>
+  <g stroke="#CFC4B4" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M692 276c68-7 136-4 200 10M692 302c68-7 136-4 200 10M692 328c44-5 88-5 130 0"/>
+    <path d="M1160 276c-20-2-40-3-58-3M1160 302c-20-2-40-3-58-3M1160 328c-14-1-30-2-44-2"/>
+  </g>
+  <path d="M926 108c60-60 120-76 186-62-24 88-26 190 0 292-70-10-130 6-186 56z" fill="#EADFCB"/>
+  <path d="M926 108c60-60 120-76 186-62-8 30-14 62-17 94-60-10-116 4-169 52z" fill="#F0A35E" opacity=".9"/>
+  <path d="M926 108v286" stroke="#D8CCB8" stroke-width="3"/>
+</svg>
