@@ -23,6 +23,7 @@ class MainActivity : ComponentActivity() {
         // scripts/screenshots.sh opens a page directly and waits for the log line.
         val scene = intent.getStringExtra("scene")
         val page = intent.getIntExtra("page", 0)
+        val held = intent.getFloatExtra("held", 0.3f)
         setContent {
             val state = rememberPageFlipState(page) { WeatherBook.pages.size }
             SampleApp(state)
@@ -36,8 +37,8 @@ class MainActivity : ComponentActivity() {
                             state.turnForward(
                                 keyframes {
                                     durationMillis = 120_000
-                                    0.3f at 500
-                                    0.3f at 119_000
+                                    held at 500
+                                    held at 119_000
                                 },
                             )
                         }

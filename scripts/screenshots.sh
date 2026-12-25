@@ -6,9 +6,9 @@
 set -euo pipefail
 source "$(dirname "$0")/screenshot-lib.sh"
 
-# scene <scene> <page index> <file>. "turning" scenes hold the leaf in mid-air.
+# scene <scene> <page index> <file> [how far the turn is held]. "turning" scenes hold the leaf in mid-air.
 scene() {
-  fresh_launch --es scene "$1" --ei page "$2"
+  fresh_launch --es scene "$1" --ei page "$2" --ef held "${4:-0.3}"
   wait_for_scene "$1" 60
   capture "$3" "Cover"
 }
@@ -20,5 +20,5 @@ if [ "${1:-fold}" = fold ]; then
   scene turning 3 fold-turning
 else
   scene page 3 phone-page
-  scene turning 3 phone-turning
+  scene turning 3 phone-turning 0.6
 fi
